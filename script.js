@@ -13,6 +13,14 @@ const layersConfig = [
     { table: 'trace_points_ayitika', type: 'point', color:'#00FFFF', label: 'Trace points AYITIKA'},
     { table: 'parcelles_de_cacao', type: 'point', color: '#f1c40f', label: 'Parcelles de cacao' },
     { table: 'parcelles_de_cacao2', type: 'point', color: '#ff00ff', label: 'Parcelles ORE' },
+    { table: 'misek_guermil_ceci', type: 'point', color: '#e67e22', label: 'Misek Guermil CECI' },
+    { table: 'misek_joanes_ceci', type: 'point', color: '#8e44ad', label: 'Misek Joanes CECI' },
+    { table: 'misek_tarin', type: 'point', color: '#FF69B4', label: 'Misek Tarin CECI' },
+    { table: 'misek_ti_kok_ceci', type: 'point', color: '#9400D3', label: 'Misek Ti Kok CECI' },
+    { table: 'seuils_guermil_ceci', type: 'point', color: '#00FF7F', label: 'Seuils Guermil CECI' },
+    { table: 'seuils_joanes_ceci', type: 'point', color: '#7FFF00', label: 'Seuils Joanes CECI' },
+    { table: 'seuils_loseyan_ceci', type: 'point', color: '#FF4500', label: 'Seuils Loseyan CECI' },
+    { table: 'seuils_ti_kok_ceci', type: 'point', color: '#d35400', label: 'Seuils Ti Kok CECI' },
     
     // LINES
     { table: 'line_protection_riviere', type: 'line', color: '#f1c40f', label: 'Line protection riviere' },
