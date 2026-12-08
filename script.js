@@ -35,6 +35,8 @@ const layersConfig = [
     { table: 'zone_bande_riveraine_15m', type: 'polygon', color: '#8e44ad', label: 'Zone bande riveraine' },
     { table: 'zone_de_culture_perenne_100m', type: 'polygon', color: '#2ecc71', label: 'Zone de culture perenne' },
     { table: 'breche_total', type: 'polygon', color: '#d4ac0d', label: 'Breches' },
+    { table: 'basin_corail', type: 'polygon', color: '#FF1493', label: 'Bassin de Corail' },
+    { table: 'basin_baraderes', type: 'polygon', color: '#FFD700', label: 'Bassin de Baraderes' },
     { table: 'limite_baraderes_cayemites', type: 'polygon', color: '#27ae60', label: 'Limite Baraderes' }
 ];
 
