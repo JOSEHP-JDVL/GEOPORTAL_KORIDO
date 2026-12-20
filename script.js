@@ -21,6 +21,8 @@ const layersConfig = [
     { table: 'seuils_joanes_ceci', type: 'point', color: '#7FFF00', label: 'Seuils Joanes CECI' },
     { table: 'seuils_loseyan_ceci', type: 'point', color: '#FF4500', label: 'Seuils Loseyan CECI' },
     { table: 'seuils_ti_kok_ceci', type: 'point', color: '#d35400', label: 'Seuils Ti Kok CECI' },
+    { table: 'cordon_pierre_ore', type: 'point', color: '#FF1493', label: 'Cordon de pierre - ORE' },
+    { table: 'seuils_ore', type: 'point', color: '#FFD700', label: 'Seuils - ORE' },
     
     // LINES
     { table: 'line_protection_riviere', type: 'line', color: '#f1c40f', label: 'Line protection riviere' },
